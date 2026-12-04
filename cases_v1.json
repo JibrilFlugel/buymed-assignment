@@ -1,0 +1,22 @@
+[
+  {"id": "C01", "subtotal": 0, "shipping": 30000},
+  {"id": "C02", "subtotal": 439999, "shipping": 30000},
+  {"id": "C03", "subtotal": 440000, "shipping": 30000},
+  {"id": "C04", "subtotal": 440001, "shipping": 30000},
+  {"id": "C05", "subtotal": 749999, "shipping": 30000},
+  {"id": "C06", "subtotal": 750000, "shipping": 30000},
+  {"id": "C07", "subtotal": 959999, "shipping": 30000},
+  {"id": "C08", "subtotal": 960000, "shipping": 30000},
+  {"id": "C09", "subtotal": 1000000000, "shipping": 1000000000},
+  {"id": "C10", "subtotal": 500000, "shipping": 30000, "note": "extra fields are ignored"},
+  {"id": "D01-integral-decimal", "subtotal": 500000.0, "shipping": 30000.0},
+  {"id": "B01-subtotal-bool", "subtotal": true, "shipping": 30000},
+  {"id": "B02-subtotal-decimal-fraction", "subtotal": 500000.5, "shipping": 30000},
+  {"id": "B03-subtotal-string", "subtotal": "500000", "shipping": 30000},
+  {"id": "B04-subtotal-null", "subtotal": null, "shipping": 30000},
+  {"id": "B05-subtotal-negative", "subtotal": -1, "shipping": 30000},
+  {"id": "B06-subtotal-too-large", "subtotal": 1000000001, "shipping": 30000},
+  {"id": "B07-shipping-decimal", "subtotal": 500000, "shipping": 30000.5},
+  {"id": "B08-missing-shipping", "subtotal": 500000},
+  {"id": "B09-valid-after-invalids", "subtotal": 960000, "shipping": 30000}
+]

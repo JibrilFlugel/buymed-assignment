@@ -1,0 +1,118 @@
+[
+  {
+    "id": "C01",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 30000
+  },
+  {
+    "id": "C02",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 469999
+  },
+  {
+    "id": "C03",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 470000
+  },
+  {
+    "id": "C04",
+    "automatic_discount": 44000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 426001
+  },
+  {
+    "id": "C05",
+    "automatic_discount": 74999,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 705000
+  },
+  {
+    "id": "C06",
+    "automatic_discount": 75000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 705000
+  },
+  {
+    "id": "C07",
+    "automatic_discount": 75000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 914999
+  },
+  {
+    "id": "C08",
+    "automatic_discount": 75000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 885000
+  },
+  {
+    "id": "C09",
+    "automatic_discount": 75000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 999925000
+  },
+  {
+    "id": "C10",
+    "automatic_discount": 50000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 480000
+  },
+  {
+    "id": "D01-integral-decimal",
+    "automatic_discount": 50000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 480000
+  },
+  {
+    "id": "B01-subtotal-bool",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "B02-subtotal-decimal-fraction",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "B03-subtotal-string",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "B04-subtotal-null",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "B05-subtotal-negative",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "B06-subtotal-too-large",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "B07-shipping-decimal",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "B08-missing-shipping",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "B09-valid-after-invalids",
+    "automatic_discount": 75000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 885000
+  }
+]
